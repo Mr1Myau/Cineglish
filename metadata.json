@@ -1,0 +1,8 @@
+{
+  "name": "Cineglish",
+  "description": "Watch. Learn. Grow. An interactive educational platform that helps 7th-8th grade students improve their English through movies with vocabulary prep, predictions, and quizzes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
